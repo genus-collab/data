@@ -13,6 +13,7 @@ was computed) and a `SHA256SUMS` list.
 | solutions/refined-gap-local-p2 | [`projects/solutions/refined-gap-local-p2`](projects/solutions/refined-gap-local-p2/) | [`solutions/refined-gap-local-p2/v1`](https://github.com/genus-collab/data/releases/tag/solutions/refined-gap-local-p2/v1) |
 | solutions/conifold-gap-formal-quintic | [`projects/solutions/conifold-gap-formal-quintic`](projects/solutions/conifold-gap-formal-quintic/) | [`solutions/conifold-gap-formal-quintic/v1`](https://github.com/genus-collab/data/releases/tag/solutions/conifold-gap-formal-quintic/v1) |
 | solutions/exceptional-quantum-mckay | [`projects/solutions/exceptional-quantum-mckay`](projects/solutions/exceptional-quantum-mckay/) | [`solutions/exceptional-quantum-mckay/v1`](https://github.com/genus-collab/data/releases/tag/solutions/exceptional-quantum-mckay/v1) |
+| solutions/e8-exterior-characters | [`projects/solutions/e8-exterior-characters`](projects/solutions/e8-exterior-characters/) | [`solutions/e8-exterior-characters/v1`](https://github.com/genus-collab/data/releases/tag/solutions/e8-exterior-characters/v1) |
 
 ## Layout
 
