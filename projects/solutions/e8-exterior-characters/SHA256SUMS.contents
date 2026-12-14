@@ -1,0 +1,3 @@
+# Files inside the asset, paths relative to code/ of the project (after extracting, check there with: sha256sum -c SHA256SUMS.contents)
+d3d3021d9a0a8764636c9cbf33bbe95e9a9e3e4be4ce2d3989def82da59ec51f *results/DictFile.bin
+50a71d49dcf66d4dd4fbcdc9e67f38aa69bca86a9e4f1b96a263693837149de5 *results/SolFileE8.bin
